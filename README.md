@@ -22,6 +22,9 @@ in folders that Git ignores (`private/`, `data/`).
    (your target roles, cities, companies).
 5. `python -m careerpilot init`, then `register-cv`, then
    `import-facts private/career_facts.json`.
+6. Optional, if you use Claude Code: `powershell -ExecutionPolicy Bypass -File .\claude_rules\install-rules.ps1 -Personalize`
+   installs generic working rules and asks a few questions to build *your* profile
+   (see `claude_rules/README.md`). Your answers stay on your PC.
 
 Never commit anything from `private/` or `data/`. `.gitignore` already excludes them,
 plus PDFs, Word files, databases and key/token files.

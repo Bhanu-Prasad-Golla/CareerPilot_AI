@@ -63,6 +63,5 @@ desktop.ini
 *.cache
 
 # Local-only extras
-claude_rules/
 *.log
 *.jsonl

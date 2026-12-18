@@ -1,0 +1,8 @@
+- [CareerPilot constraints](careerpilot-constraints.md) — truthfulness, local-only privacy, authorized sources, approval gates
+- [Application workflow](application-workflow.md) — live-check the posting, show the job description first, then tailor
+- [CV chronological order](cv-chronological-order.md) — experience always newest first
+- [3-step review rule](three-step-review-rule.md) — mandatory recruiter/rewrite/ATS review before approval
+- [LinkedIn approval workflow](linkedin-approval-workflow.md) — Claude drafts, the user approves every item
+- [Job search profile](job-search-profile.md) — the user's background and verified facts (personalized)
+- [Targets](careerpilot-targets.md) — target roles and regions (personalized)
+- [CV decisions](careerpilot-cv-decisions.md) — what goes on and stays off the CV (personalized)
