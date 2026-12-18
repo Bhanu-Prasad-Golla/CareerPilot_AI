@@ -1,0 +1,12 @@
+[
+  {"key": "c1", "category": "contact", "content": "Your Full Name", "source": "user_confirmed"},
+  {"key": "c2", "category": "contact", "content": "you@example.com", "source": "user_confirmed"},
+  {"key": "c3", "category": "contact", "content": "+00 000 0000000", "source": "user_confirmed"},
+  {"key": "p1", "category": "profile", "content": "One or two sentences about your verified experience", "source": "master_cv"},
+  {"key": "e1", "category": "education", "content": "M.Sc. Your Degree, Your University, 04/2025 - expected 09/2027", "source": "master_cv"},
+  {"key": "x1", "category": "experience", "content": "What you did, with which tools", "source": "master_cv", "heading": "Employer | Job Title | full-time | 01/2020 - 12/2022 | City, Country"},
+  {"key": "j1", "category": "project", "content": "What you built and your own contribution", "source": "master_cv", "heading": "Project name | Course or employer | 2025 | solo"},
+  {"key": "s1", "category": "skill", "content": "Programming: Python, C", "source": "master_cv"},
+  {"key": "l1", "category": "language", "content": "English C1; German B1 (no certificate)", "source": "user_confirmed"},
+  {"key": "v1", "category": "work_authorisation", "content": "Private note, never printed on a CV", "source": "user_confirmed", "private": true}
+]

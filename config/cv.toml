@@ -1,0 +1,27 @@
+# CV and cover-letter settings. EDIT THESE for yourself.
+
+[cv]
+language = "en"                  # German-style CV layout, English language
+max_pages = 2                    # A4; content is reduced automatically to fit
+bullets_per_entry = 4            # 4-5 evidence-supported bullets where space allows
+min_bullets_per_entry = 3
+max_projects = 3
+include_photo = false            # no photo
+include_birth_date = false       # no date of birth
+include_nationality = false      # no nationality
+show_work_permit = false         # visa / work permit never mentioned
+location = "Your City, Your Country"   # printed on every CV; letters use the city part
+
+# Text fragments containing these terms are never printed on a CV (e.g. internal tool names,
+# confidential project names). Matching is case-insensitive.
+exclude_terms = []
+
+[cover_letter]
+language = "en"                  # English, also for German-language postings
+generate_for_categories = ["A", "B"]
+
+[queue]
+# "High-quality P1 matches" prepared by `prepare --p1`
+categories = ["A", "B"]
+min_score = 75
+priorities = ["P1"]
